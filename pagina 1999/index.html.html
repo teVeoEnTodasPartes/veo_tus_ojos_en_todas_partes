@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>puedo ver tus ojos en mis sueños</title>
+
+  <style>
+    /* Fondo animado de estrellas */
+  body {
+  background-image: url("stars2.gif");
+  background-repeat: repeat;
+  background-color: black; /* asegura que si el GIF no carga, hay negro */
+  color: lime; /* todos los textos verdes */
+}
+
+
+    /* Parpadeo 90s */
+    .parpadeo {
+      animation: blink 1s step-start infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <center>
+
+    <!-- Música -->
+    <audio id="musica" loop>
+      <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1>XanaX ZzZenn</h1>
+    <marquee>DI NO A LA KETAMINA</marquee>
+
+    <br><br>
+
+    <!-- GIF principal -->
+    <img src="weed420.gif">
+
+    <p class="parpadeo">NO AL FASCISMO</p>
+
+  </center>
+
+  <!-- Script para que la música suene al click -->
+  <script>
+    document.body.addEventListener("click", function () {
+      const audio = document.getElementById("musica");
+      audio.volume = 0.6;
+      audio.play();
+    }, { once: true });
+  </script>
+</body>
+</html>
